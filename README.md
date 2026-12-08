@@ -45,9 +45,7 @@ I explored three directions before combining the strongest ideas into one.
 | **Ready** | A shared checklist of legal, money, and care tasks that siblings can split up, plus a directory of local help | Acting before a crisis; the adult child as the one who acts |
 | **Mustard** | Brings the two together: talks, money, legal tasks, and local help in one calm, warm app | All of the above |
 
-The name *Mustard* is a nod to the "sandwich generation": the layer that holds everything together.
-
-<!-- Optional: add one screenshot for each concept below -->
+The name *Mustard* is a nod to the "sandwich generation": the layer that makes it a sandwich.
 
 ## Design choices grounded in the research
 
