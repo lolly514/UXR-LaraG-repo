@@ -1,4 +1,4 @@
-<img width="397" height="759" alt="Screenshot 2026-12-08 at 12 16 42 PM" src="https://github.com/user-attachments/assets/db495260-7f22-4c75-8ff5-ce4fd208b054" />
+
 https://claude.ai/artifact/9ERTMfe63PhPLxTFdzDM81#artboard-fa1e4b09cafb
 [README.md](https://github.com/user-attachments/files/36053112/README.md)
 # Mustard: Helping the Sandwich Generation Care for Aging Parents
