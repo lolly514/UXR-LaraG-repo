@@ -55,7 +55,7 @@ The name *Mustard* is a nod to the "sandwich generation": the layer that makes i
 
 ## Limitations
 
-This is a concept, not a validated product. The underlying research used a convenience sample (mostly white, English-speaking women) with a small, uneven group of aging adults. Local details in the prototype, such as Austin, Texas resources, are illustrative placeholders.
+This is a concept, not a validated product. The underlying research used a convenience sample (mostly white, English-speaking) with a small, uneven group of aging adults. Local details in the prototype, such as Austin, Texas resources, are illustrative placeholders.
 
 ## What I'd test next
 
